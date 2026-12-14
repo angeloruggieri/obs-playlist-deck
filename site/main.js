@@ -119,7 +119,7 @@
     "dl.for": "Scarica per",
     "dl.other": "Anche per",
     "dl.sd": "Incluso in ogni release, per l’app Stream Deck 6.0 o successiva. Richiede il server obs-websocket attivo in OBS.",
-    "dl.fine": "Le build non hanno firma del codice: Windows può mostrare SmartScreen, e su macOS va tolta una volta la quarantena del download (<a href=\"https://github.com/angeloruggieridj/obs-playlist-deck#installation\">passaggi nel README</a>). Ogni release include i digest SHA-256 e un’attestazione di build: <a href=\"https://github.com/angeloruggieridj/obs-playlist-deck/blob/main/docs/verification.md\">come verificare un download</a>.",
+    "dl.fine": "Le build non hanno firma del codice: Windows può mostrare SmartScreen, e su macOS va tolta una volta la quarantena del download (<a href=\"https://github.com/angeloruggieri/obs-playlist-deck#installation\">passaggi nel README</a>). Ogni release include i digest SHA-256 e un’attestazione di build: <a href=\"https://github.com/angeloruggieri/obs-playlist-deck/blob/main/docs/verification.md\">come verificare un download</a>.",
     "foot.license": "GPL-2.0-or-later. Non affiliato a OBS Project.",
     "foot.remote": "Documentazione controllo remoto",
     "foot.issues": "Segnala un problema",
@@ -531,7 +531,7 @@
     render();
 
     if (!window.fetch) return;
-    fetch("https://api.github.com/repos/angeloruggieridj/obs-playlist-deck/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+    fetch("https://api.github.com/repos/angeloruggieri/obs-playlist-deck/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (rel) {
         if (!rel || !rel.assets) return;
