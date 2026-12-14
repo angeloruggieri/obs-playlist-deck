@@ -4,18 +4,18 @@
 
 **Queue, play, and control local media through an existing OBS source — from a native dock.**
 
-**[Website](https://angeloruggieridj.github.io/obs-playlist-deck/)**
+**[Website](https://angeloruggieri.github.io/obs-playlist-deck/)**
 
-[![Build](https://github.com/angeloruggieridj/obs-playlist-deck/actions/workflows/build_project.yml/badge.svg)](https://github.com/angeloruggieridj/obs-playlist-deck/actions/workflows/build_project.yml)
-[![Latest release](https://img.shields.io/github/v/release/angeloruggieridj/obs-playlist-deck?include_prereleases&sort=semver)](https://github.com/angeloruggieridj/obs-playlist-deck/releases)
-[![Downloads](https://img.shields.io/github/downloads/angeloruggieridj/obs-playlist-deck/total)](https://github.com/angeloruggieridj/obs-playlist-deck/releases)
-[![License: GPL v2+](https://img.shields.io/github/license/angeloruggieridj/obs-playlist-deck)](LICENSE)
+[![Build](https://github.com/angeloruggieri/obs-playlist-deck/actions/workflows/build_project.yml/badge.svg)](https://github.com/angeloruggieri/obs-playlist-deck/actions/workflows/build_project.yml)
+[![Latest release](https://img.shields.io/github/v/release/angeloruggieri/obs-playlist-deck?include_prereleases&sort=semver)](https://github.com/angeloruggieri/obs-playlist-deck/releases)
+[![Downloads](https://img.shields.io/github/downloads/angeloruggieri/obs-playlist-deck/total)](https://github.com/angeloruggieri/obs-playlist-deck/releases)
+[![License: GPL v2+](https://img.shields.io/github/license/angeloruggieri/obs-playlist-deck)](LICENSE)
 
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS%20universal-blue)
 ![OBS](https://img.shields.io/badge/OBS%20Studio-30.0%2B-302e31?logo=obsstudio)
 ![Languages](https://img.shields.io/badge/i18n-10%20languages-brightgreen)
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-scanned-394eff?logo=virustotal&logoColor=white)](https://github.com/angeloruggieridj/obs-playlist-deck/releases/latest)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-scanned-394eff?logo=virustotal&logoColor=white)](https://github.com/angeloruggieri/obs-playlist-deck/releases/latest)
 [![Build provenance](https://img.shields.io/badge/provenance-attested-2da44e?logo=github&logoColor=white)](docs/verification.md)
 
 </div>
@@ -101,7 +101,7 @@ hand while live. No browser source, no embedded web server: pure OBS + Qt.
 ## Installation
 
 Download your platform's build from the
-[**Releases**](https://github.com/angeloruggieridj/obs-playlist-deck/releases) page.
+[**Releases**](https://github.com/angeloruggieri/obs-playlist-deck/releases) page.
 
 > [!IMPORTANT]
 > The builds are **not code-signed**, so your OS may block or warn about them the

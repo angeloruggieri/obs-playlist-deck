@@ -9,7 +9,7 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ### Added
 
-- **Project website** at <https://angeloruggieridj.github.io/obs-playlist-deck/> (English and Italian).
+- **Project website** at <https://angeloruggieri.github.io/obs-playlist-deck/> (English and Italian).
 
 ## [1.4.2] — 2026-11-10
 
